@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-ow7fwdahpq-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/eurecomgpt-512916-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-0ebfef",
+    "chat_replies": 3,
+    "instance": "e975e9a7",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 2
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " be to sorr the to hand.\n\nYORK:\n\nPERDITA:\nI he may frame we hath should honours ",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "1fd1cdc7",
+    "history_status": 404,
+    "message_count": 0
+  }
+}

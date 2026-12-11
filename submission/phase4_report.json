@@ -3,12 +3,12 @@
   "chat_url": "https://chat-ow7fwdahpq-uc.a.run.app",
   "ui_url": "https://storage.googleapis.com/eurecomgpt-512916-eurecomgpt/index.html",
   "before": {
-    "session_id": "grade-0ebfef",
+    "session_id": "grade-99ecda",
     "chat_replies": 3,
-    "instance": "e975e9a7",
+    "instance": "697f6e15",
     "store": "memory",
     "history_status": 200,
-    "message_count": 2
+    "message_count": 6
   },
   "sample": {
     "question": "love and death",
@@ -20,7 +20,7 @@
     ]
   },
   "after": {
-    "instance": "1fd1cdc7",
+    "instance": "233d3b8c",
     "history_status": 404,
     "message_count": 0
   }
